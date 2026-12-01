@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tổng hợp tài liệu học tập dành cho sinh viên.">
+  <title>Tài liệu học tập</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-image" src="cover.png" alt="Ảnh bìa anime tóc vàng trên nền xanh turquoise">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <h1>Tài liệu học tập</h1>
+      <div class="hero-details">
+        <p><strong>Tiktok:</strong> Cá thể ÙM vượt trội</p>
+        <p><strong>Facebook:</strong> Huỳnh Như</p>
+        <p><strong>Mua tài liệu Kinh tế lượng liên hệ Zalo:</strong> 0862078774</p>
+      </div>
+      <a class="hero-cta" href="#guide">Khám phá tài liệu <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-sticker" aria-hidden="true">study<br>buddy ♡</div>
+  </header>
+
+  <main>
+    <section class="welcome-card">
+      <div class="welcome-icon" aria-hidden="true">✿</div>
+      <div>
+        <p class="section-kicker">A LITTLE NOTE</p>
+        <h2>Xin chào mấy em, chị là Huỳnh Như!</h2>
+        <p>Chị tổng hợp một số tài liệu để mọi người tiện tham khảo trong quá trình học tập và ôn thi. Hy vọng những tài liệu này sẽ giúp ích cho mọi người!</p>
+        <p class="affiliate-note">Để mở khóa tài liệu, mọi người nhấn vào liên kết Shopee ở Bước 1 rồi quay lại trang này nhé. Chị có thể nhận được một khoản hoa hồng nhỏ từ liên kết tiếp thị mà không làm tăng giá sản phẩm của mọi người. Cảm ơn mọi người đã ủng hộ chị ♡</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="guide">
+      <div class="section-heading">
+        <p class="section-kicker">YOUR STUDY LIBRARY</p>
+        <h2>Kho tài liệu học tập</h2>
+        <p>Làm theo 2 bước để truy cập 15 tài liệu bên dưới.</p>
+      </div>
+
+      <section class="step-card" aria-labelledby="step-one-title">
+        <div class="step-number">01</div>
+        <div class="step-body">
+          <div class="step-heading">
+            <div>
+              <p class="step-kicker">STEP ONE</p>
+              <h3 id="step-one-title">Truy cập liên kết Shopee</h3>
+              <p>Nhấn nút bên dưới để mở liên kết Shopee trong tab mới. Sau đó quay lại trang này.</p>
+            </div>
+            <span class="step-emoji" aria-hidden="true">🛍️</span>
+          </div>
+          <a href="https://s.shopee.vn/8V97ofGLqA" id="shopeeBtn" class="shopee-button" target="_blank" rel="noopener noreferrer">Truy cập Shopee <span aria-hidden="true">↗</span></a>
+          <p id="step1Status" class="status">Chưa hoàn thành bước 1</p>
+        </div>
+      </section>
+
+      <section class="step-card library-card" aria-labelledby="step-two-title">
+        <div class="step-number">02</div>
+        <div class="step-body">
+          <div class="step-heading">
+            <div>
+              <p class="step-kicker">STEP TWO</p>
+              <h3 id="step-two-title">Chọn tài liệu cần xem</h3>
+              <p>Sau khi nhấn nút Shopee, các tài liệu sẽ được mở khóa trên trang này.</p>
+            </div>
+            <span class="step-emoji" aria-hidden="true">📚</span>
+          </div>
+          <div class="library-status">
+            <span id="step2Status" class="status muted">Tài liệu đang bị khóa</span>
+            <span id="progress" class="progress-pill">0/2 bước</span>
+          </div>
+          <div class="course-list">
+            <article class="course-item"><div class="course-icon">🎒</div><div class="course-info"><h4>List đồ đi quân sự</h4><p>Danh sách đồ dùng cần chuẩn bị khi đi quân sự</p></div><a href="#" id="quansuBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">📈</div><div class="course-info"><h4>Kinh tế học vi mô</h4><p>Tài liệu tiếng Anh</p></div><a href="#" id="microBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">🌐</div><div class="course-info"><h4>Kinh tế học vĩ mô</h4><p>Tài liệu tiếng Anh</p></div><a href="#" id="macroBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">🗂️</div><div class="course-info"><h4>Quản trị học</h4><p>Tài liệu tiếng Anh và tiếng Việt</p></div><a href="#" id="quantriBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">🧮</div><div class="course-info"><h4>Nguyên lý kế toán</h4><p>Tài liệu tiếng Anh và tiếng Việt</p></div><a href="#" id="ketoanBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">📣</div><div class="course-info"><h4>Nguyên lý Marketing</h4><p>Tài liệu tiếng Anh</p></div><a href="#" id="marketingEnBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">💡</div><div class="course-info"><h4>Nguyên lý Marketing</h4><p>Tài liệu tiếng Việt</p></div><a href="#" id="marketingViBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">💰</div><div class="course-info"><h4>Tài chính doanh nghiệp</h4><p>Tài liệu tiếng Anh</p></div><a href="#" id="taichinhEnBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">🏦</div><div class="course-info"><h4>Tài chính doanh nghiệp</h4><p>Tài liệu tiếng Việt</p></div><a href="#" id="taichinhViBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">⚖️</div><div class="course-info"><h4>Pháp luật đại cương</h4><p>Tài liệu học tập môn Pháp luật đại cương</p></div><a href="#" id="phapluatBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">💬</div><div class="course-info"><h4>Tiếng Anh trong kinh doanh</h4><p>Tài liệu học tập môn Tiếng Anh trong kinh doanh</p></div><a href="#" id="taKinhDoanhBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">🎓</div><div class="course-info"><h4>Tiếng Anh trong kinh doanh nâng cao</h4><p>Tài liệu học tập môn Tiếng Anh trong kinh doanh nâng cao</p></div><a href="#" id="taKinhDoanhNCBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">📖</div><div class="course-info"><h4>Triết học Mác - Lênin</h4><p>Tài liệu học tập môn Triết học Mác - Lênin</p></div><a href="#" id="trietHocBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">🧾</div><div class="course-info"><h4>Thuế</h4><p>Tài liệu học tập môn Thuế</p></div><a href="#" id="thueBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+            <article class="course-item"><div class="course-icon">⚖️</div><div class="course-info"><h4>Luật Kinh Doanh</h4><p>Tài liệu học tập môn Luật Kinh Doanh</p></div><a href="#" id="luatKinhDoanhBtn" class="course-btn locked" aria-disabled="true">Xem tài liệu <span>→</span></a></article>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer"><p>Made with love & a little caffeine <span>♡</span></p><small>Chúc mọi người học tập thật tốt!</small></footer>
+</body>
+</html>
