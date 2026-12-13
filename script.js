@@ -3,6 +3,7 @@
 const SHOPEE_URL = "https://s.shopee.vn/8V97ofGLqA";
 
 const courses = [
+  { id: "gpaBtn", url: "gpa.html" },
   { id: "quansuBtn", url: "https://docs.google.com/spreadsheets/d/10aOEOAeB5oTOF6XHuRdF-ykHII4BXWcgyfNTCIyqt-M/htmlview" },
   { id: "microBtn", url: "https://learn.mru.org/courses/principles-of-microeconomics" },
   { id: "macroBtn", url: "https://learn.mru.org/courses/principles-of-macroeconomics" },
@@ -43,7 +44,7 @@ function setLockedState() {
     status1.className = "status";
   }
   if (status2) {
-    status2.textContent = "Tài liệu đang bị khóa";
+    status2.textContent = "Tài liệu và công cụ GPA đang bị khóa";
     status2.className = "status muted";
   }
   if (progress) progress.textContent = "0/2 bước";
@@ -64,7 +65,7 @@ function unlockCourses() {
     status1.className = "status done";
   }
   if (status2) {
-    status2.textContent = "✓ Đã mở khóa 15 tài liệu";
+    status2.textContent = "✓ Đã mở khóa 15 tài liệu và công cụ GPA";
     status2.className = "status done";
   }
   if (progress) progress.textContent = "2/2 bước";
